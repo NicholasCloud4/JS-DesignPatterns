@@ -1,5 +1,5 @@
 import { orderModule } from "./modules/order.js";
-import { shippingModule} from "./modules/shipping.js";
+import { shippingModule } from "./modules/shipping.js";
 
 // Usage of global functions
 orderModule.create(1, '2x jeans, 1x t-shirt'); // imagine more complex details here

@@ -1,6 +1,6 @@
 var orderData = {
     orderId: 101,
-    name: "Dalibor",
+    name: "Nicholas",
     items: []
 };
 
@@ -18,8 +18,8 @@ export const orderModule = {
         console.log(`Order ${orderId} status updated to ${status}`);
     },
 
-    getOrderData(){
-        return {...orderData};
+    getOrderData() {
+        return { ...orderData };
     }
 
 }
