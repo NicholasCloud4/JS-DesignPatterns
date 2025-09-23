@@ -1,21 +1,5 @@
-// User operations
-function userAdminCreate(userData) { // instead od userCreate()
-    console.log('Creating user:', userData);
-}
-
-function userAdminUpdate(userId, userData) {
-    console.log(`Updating user ${userId}:`, userData);
-}
-
-
-// Product operations
-function productCreate(productData) {
-    console.log('Creating product:', productData);
-}
-
-function productUpdate(productId, productData) {
-    console.log(`Updating product ${productId}:`, productData);
-}
+import { userAdminCreate, userAdminUpdate } from './modules/userOperations.js';
+import { productCreate, productUpdate } from './modules/productOperations.js';
 
 
 // Example usage
